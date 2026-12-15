@@ -1,0 +1,256 @@
+@font-face {
+  font-family: "Bruno Ace";
+  src: url("./assets/bruno-ace.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Pretendard;
+  src: url("./assets/pretendard-regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  background: #0d0d0d;
+  color: #eee;
+  font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.hero {
+  --unit: min(1vw, 19.2px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  inline-size: min(100%, 1920px);
+  min-block-size: calc(var(--unit) * 97.2826);
+  margin-inline: auto;
+  color: #eee;
+  background: #0d0d0d;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.scene__video {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: -17.65625%;
+  inline-size: 127.5%;
+  aspect-ratio: 2448 / 1719;
+  object-fit: cover;
+  filter: grayscale(1) sepia(.19) hue-rotate(215deg);
+  mix-blend-mode: screen;
+  mask-image: linear-gradient(to bottom, #000 87%, transparent);
+  opacity: 0;
+}
+
+.hero[data-video-ready] .scene__video {
+  opacity: .1;
+}
+
+.hero[data-video-ready] .artwork-position {
+  opacity: 0;
+}
+
+.scene__video,
+.artwork-position {
+  transition: opacity 350ms ease-out;
+}
+
+.artwork-position {
+  position: absolute;
+  inset-block-start: calc(var(--unit) * -7.3775);
+  inset-inline-start: -59.4078%;
+  display: grid;
+  place-items: center;
+  inline-size: 131.0503%;
+  block-size: calc(var(--unit) * 103.415);
+}
+
+.artwork {
+  position: relative;
+  isolation: isolate;
+  inline-size: 58.738%;
+  aspect-ratio: 1477.944 / 2216.916;
+  opacity: .1;
+  transform: rotate(75.51deg);
+}
+
+.artwork img,
+.artwork::after {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.artwork img {
+  object-fit: cover;
+  filter: saturate(0);
+}
+
+.artwork::after {
+  content: "";
+  mix-blend-mode: color;
+  mask: url("./assets/rhythm-wave.webp") center / cover no-repeat;
+  background: linear-gradient(103.19deg,
+    rgb(140 153 191 / .89) 3.252%,
+    rgb(168 154 198 / .89) 39.024%,
+    rgb(159 144 190 / .89) 58.537%,
+    rgb(154 159 196 / .89) 84.553%);
+}
+
+.lavender-light {
+  position: absolute;
+  inset-inline-start: 17.9167%;
+  inset-block-start: calc(var(--unit) * 10.4448);
+  inline-size: 40.9375%;
+  block-size: auto;
+}
+
+.rhythm-title {
+  position: absolute;
+  inset-inline-start: 31.6146%;
+  inset-block-start: calc(var(--unit) * 21.6429);
+  margin: 0;
+  font-family: "Bruno Ace", system-ui, sans-serif;
+  font-size: clamp(2rem, calc(var(--unit) * 5.20833), 6.25rem);
+  font-weight: 400;
+  line-height: 1.21;
+}
+
+.rhythm-title span {
+  white-space: nowrap;
+}
+
+.hero__description {
+  position: absolute;
+  inset-inline-start: 55.2083%;
+  inset-block-start: calc(var(--unit) * 34.4554);
+  inline-size: 35.7292%;
+  margin: 0;
+  color: rgb(239 239 239 / .8);
+  font-size: clamp(1rem, calc(var(--unit) * 1.1458), 1.375rem);
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.motion-toggle {
+  position: absolute;
+  inset-block-start: max(1.25rem, env(safe-area-inset-top, 0px));
+  inset-inline-end: clamp(1.25rem, 5vw, 5rem);
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  min-block-size: 44px;
+  padding: .5rem .9rem;
+  border: 1px solid #494652;
+  border-radius: 999px;
+  color: #dfdae9;
+  background: rgb(19 17 24 / .72);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+  transition: background-color 180ms, border-color 180ms;
+}
+
+.motion-toggle[hidden] {
+  display: none;
+}
+
+.motion-toggle:hover {
+  border-color: #9e92bd;
+  background: #242030;
+}
+
+.motion-toggle:focus-visible {
+  outline: 2px solid #a49cf8;
+  outline-offset: 4px;
+}
+
+.motion-toggle__icon {
+  display: block;
+  inline-size: .75rem;
+  block-size: .75rem;
+  flex: none;
+}
+
+.motion-toggle[aria-pressed="true"] .motion-toggle__icon {
+  border-inline: 2px solid currentColor;
+  border-radius: 1px;
+  inline-size: .6rem;
+}
+
+.motion-toggle[aria-pressed="false"] .motion-toggle__icon {
+  border-block: .35rem solid transparent;
+  border-inline-start: .55rem solid currentColor;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    display: grid;
+    align-items: start;
+    min-block-size: max(100svh, 41rem);
+  }
+
+  .hero__content {
+    padding: clamp(9rem, 23svh, 13rem) clamp(1.5rem, 7.4vw, 4rem) 6rem;
+  }
+
+  .rhythm-title {
+    position: static;
+    font-size: clamp(2.25rem, 7.9vw, 4.1rem);
+    line-height: 1.24;
+  }
+
+  .hero__description {
+    position: static;
+    inline-size: min(100%, 34rem);
+    margin-block-start: clamp(2rem, 6vw, 4rem);
+    line-height: 1.78;
+  }
+
+  .artwork-position {
+    inset-inline-start: min(-83%, -19rem);
+    inset-block-start: -1rem;
+    inline-size: max(175%, 43rem);
+    block-size: max(98%, 38rem);
+  }
+
+  .scene__video {
+    inset-inline-start: min(-39%, -8rem);
+    inline-size: max(168%, 42rem);
+  }
+
+  .lavender-light {
+    inset-inline-start: -5%;
+    inset-block-start: 4.5rem;
+    inline-size: max(79%, 18rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-toggle,
+  .scene__video,
+  .artwork-position {
+    transition: none;
+  }
+}

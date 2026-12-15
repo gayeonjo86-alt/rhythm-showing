@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // A plain site URL starts at the hero; explicit section links still work.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    addEventListener("pageshow", () => {
+      if (!location.hash) scrollTo({ top: 0, left: 0, behavior: "instant" });
+    });
+  </script>
+  <meta name="theme-color" content="#f8f8f5">
+  <meta name="description" content="빛·온도·사운드가 나만의 수면 리듬으로 이어지는 RHYTHM의 인터랙션 디자인 웹쇼잉.">
+  <title>RHYTHM — Web Showing</title>
+  <link rel="preload" href="./assets/showing/splash.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="./assets/showing/home.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="./assets/showing/light.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="./assets/bruno-ace.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./rhythm.css?v=im1">
+  <link rel="stylesheet" href="./showing.css?v=20261209-lp1">
+  <script src="./rhythm.js" defer></script>
+  <script src="./flow-bg.js?v=20261209-flow6"></script>
+<script src="./showing.js?v=20261209-lp1" defer></script>
+<script src="./screen-play.js?v=7" defer></script>
+<script src="./screen-demo.js?v=im1" defer></script>
+  <script src="./sound-scenes.js?v=im1" defer></script>
+</head>
+<body>
+<style>#pf-back{position:fixed;left:24px;top:20px;z-index:9999;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px 0 14px;border-radius:999px;background:rgba(255,255,255,.9);color:#111;font:600 14px/1 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;letter-spacing:.01em;text-decoration:none;border:1px solid rgba(0,0,0,.1);box-shadow:0 8px 24px rgba(0,0,0,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,color .2s,translate .2s}#pf-back:hover,#pf-back:focus-visible{background:#111;color:#fff;translate:-2px 0}#pf-back span{font-size:17px}@media (max-width:600px){#pf-back{left:12px;top:12px;height:36px;font-size:12px;padding:0 13px 0 10px}}</style>
+<a id="pf-back" href="https://gayeonjo86-alt.github.io/portfolio/#works" aria-label="포트폴리오로 돌아가기"><span aria-hidden="true">←</span>Portfolio</a>
+  <a class="skip-link" href="#overview">본문으로 건너뛰기</a>
+  <!-- 12-column grid overlay (G 키 또는 우측 하단 버튼) -->
+  <div class="grid-overlay" aria-hidden="true"><div class="grid">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div></div>
+  <button class="grid-toggle" type="button" aria-pressed="false">Grid <kbd>G</kbd></button>
+  <main class="showing">
+<header class="cover show-section" id="top">
+ <div class="cover-stage">
+  <div class="cover-meta">
+    <div><p>Interaction Design</p><span>A personal sleep experience</span></div>
+    <div><p>RHYTHM</p><span>Own your rhythm</span></div>
+    <div><p>Sleep Sync Service</p><span>Light · Temperature · Sound</span></div>
+  </div>
+  <div class="cover-left">
+  <h1 class="cover-title" aria-label="RHYTHM"><span aria-hidden="true">R</span><span aria-hidden="true">H</span><span aria-hidden="true">Y</span><span aria-hidden="true">T</span><span aria-hidden="true">H</span><span aria-hidden="true">M</span></h1>
+  <p class="cover-sub">잠이 나에게 맞춰지는 밤.<br><b>빛 · 온도 · 사운드</b>를 하나의 리듬으로.</p>
+  </div>
+  <div class="hero-phones" aria-hidden="true">
+    <div class="hero-floor"></div>
+    <div class="hp l"><div class="bz"><img src="./assets/showing/home.webp" alt=""></div><i class="di"></i></div>
+    <div class="hp c"><div class="bz"><img src="./assets/showing/splash.webp" alt=""></div><i class="di"></i></div>
+    <div class="hp r"><div class="bz"><img src="./assets/showing/light.webp" alt=""></div><i class="di"></i></div>
+  </div>
+ </div>
+</header>
+<section class="show-section overview" id="overview">
+  <div class="section-intro section-inset">
+    <h2>Overview</h2>
+    <p>불규칙한 생활 속에서 잠드는 시간은 쉽게 흐트러집니다. 원하는 시간에 편안하게 잠들기 어려워지고, 매일 달라지는 생활 패턴은 수면의 흐름에도 영향을 줍니다. 충분한 휴식을 위해서는 나의 생활에 맞는 수면 환경을 만들고, 일정한 수면 리듬을 꾸준히 유지하는 것이 중요합니다.</p>
+  </div>
+  <div class="bedroom">
+    <div class="bedroom-sticky">
+      <div class="bedroom-frame">
+        <img class="bedroom-photo" width="1840" height="855" src="./assets/showing/overview.webp" alt="조명, 매트리스, 사운드가 연결된 밤의 침실" decoding="async">
+        <span class="bedroom-lamp" aria-hidden="true"></span>
+        <span class="bedroom-wash" aria-hidden="true"></span>
+      </div>
+      <div class="bedroom-shade" aria-hidden="true"></div>
+      <div class="bedroom-dim" aria-hidden="true"></div><div class="bedroom-slogan">
+        <p class="bedroom-slogan-eyebrow" aria-hidden="true">Wake light 100%</p>
+        <h3 class="bedroom-slogan-title">잠이 나에게 맞춰지는 밤.</h3>
+        <p class="bedroom-slogan-sub">빛·온도·사운드가 당신의 리듬에 맞춰 하루를 깨웁니다.</p>
+      </div>
+      <div class="bedroom-hud" aria-hidden="true">
+        <div class="hud-left"><span class="hud-label">Wake light</span><span class="hud-value"><b data-hud="lux">0</b>%</span></div>
+        <div class="hud-bar"><i></i></div>
+        <div class="hud-right"><span class="hud-label">Time</span><span class="hud-value" data-hud="time">05:50</span></div>
+      </div>
+    </div>
+  </div></section>
+<section id="own-your-rhythm" class="hero" data-motion="off" aria-labelledby="rhythm-title">
+      <div class="scene" aria-hidden="true">
+        <div class="artwork-position">
+          <div class="artwork">
+            <img width="1024" height="1536" src="./assets/rhythm-wave.webp" alt="" decoding="async">
+          </div>
+        </div>
+        <video class="scene__video" src="./assets/rhythm-motion.mp4" muted loop playsinline preload="auto"></video>
+        <img class="lavender-light" src="./assets/lavender-light.svg" alt="" width="786" height="622">
+      </div>
+
+      <div class="hero__content">
+        <h2 id="rhythm-title" class="rhythm-title"><span>Own Your</span> <span>Rhythm.</span></h2>
+        <p class="hero__description">잠에 나를 맞추는 대신, 잠이 나에게 맞춰지도록. RHYTHM은 하루 동안 쌓인 긴장과 감정의 속도를 천천히 낮추고, 빛·온도·사운드를 나의 상태에 맞게 조율합니다. 잠들기 전의 작은 전환부터 깊은 휴식, 그리고 부드러운 기상까지. 나만의 리듬으로 하루를 마무리하고 다시 시작할 수 있는 수면 경험을 완성합니다.</p>
+      </div>
+
+
+    </section>
+<section class="show-section services wide-inset" id="services">
+  <div class="services-header">
+    <h2>Our Services</h2>
+    <p>RHYTHM은 흩어져 있던 수면 환경을 하나의 리듬으로 연결해,<br>잠들기 전부터 깨어나는 순간까지 나에게 맞는 환경을 만들어갑니다.</p>
+  </div>
+  <div class="services-grid"><article class="service-card"><h3><span>01</span> 스마트 서커디언 조명</h3><div class="svc-media svc-lamp"><img class="" width="941" height="1671" src="./assets/showing/lamp.webp" alt="스마트 서커디언 조명" decoding="async"><img class="svc-off" src="./assets/showing/lamp-off.webp" alt="" aria-hidden="true" decoding="async"></div><p>수면 유도 시에는 멜라토닌 분비를 돕는 따뜻한 저색온도 빛으로, 기상 시에는 각성을 돕는 밝고 푸른 빛으로 자동 전환되어 낮과 밤이 바뀐 생활 패턴에서도 안정적인 리듬을 유지할 수 있습니다.</p></article><article class="service-card"><h3><span>02</span> 스마트 온도 조절 매트리스</h3><div class="svc-media svc-mattress"><img class="" width="568" height="1024" src="./assets/showing/mattress.webp?v=violet" alt="스마트 온도 조절 매트리스" decoding="async"><img class="svc-off" src="./assets/showing/mattress-off.webp" alt="" aria-hidden="true" decoding="async"></div><p>수면 시 체온을 서서히 낮춰 빠른 입면을 돕고, 기상 시에는 체온을 높여 자연스러운 기상을 유도합니다. 좌우 독립 온도 제어로 개인 취향에 맞는 설정이 가능하며, 쾌적한 수면 환경을 유지합니다.</p></article><article class="service-card"><h3><span>03</span> 스마트 수면 스피커</h3><div class="svc-media svc-speaker"><img class="" width="933" height="1685" src="./assets/showing/speaker.webp" alt="스마트 수면 스피커" decoding="async"><img class="svc-off" src="./assets/showing/speaker-off.webp" alt="" aria-hidden="true" decoding="async"></div><p>주변 생활 소음을 덮어주는 화이트 노이즈, 핑크 노이즈와 ASMR 사운드로 편안한 수면 환경을 조성합니다. 타이머와 알람 기능을 통해 잠들기부터 기상까지 개인의 수면 패턴에 맞춘 사운드 환경을 지원합니다.</p></article></div></section>
+<section class="show-section sleep-rhythm" id="sleep-rhythm">
+  <div class="sleep-rhythm-head"><h2>Sleep Rhythm</h2><p>하루를 정리하고, 잠들기 좋은 환경을 만들고,<br>나만의 수면 흐름을 알아갑니다.</p></div>
+  <article class="rhythm-card gather"><video class="rhythm-motion" width="1024" height="768" autoplay muted loop playsinline preload="none" poster="./assets/showing/gather-loop.jpg" aria-label="Gather 움직이는 이미지"><source src="./assets/showing/gather-loop.mp4" type="video/mp4"></video><video class="rhythm-hover-video" muted loop playsinline preload="none" aria-hidden="true"><source src="./assets/showing/gather-hover.mp4" type="video/mp4"></video><h3>Gather</h3><p>흩어진 하루의 감각을 천천히 모으는 시간.<br>홈에서 수면 환경을 확인하고 회복 루틴을 준비합니다.</p></article><article class="rhythm-card settle"><video class="rhythm-motion" width="820" height="1024" autoplay muted loop playsinline preload="none" poster="./assets/showing/settle-loop.jpg" aria-label="Settle 움직이는 이미지"><source src="./assets/showing/settle-loop.mp4" type="video/mp4"></video><video class="rhythm-hover-video" muted loop playsinline preload="none" aria-hidden="true"><source src="./assets/showing/settle-hover.mp4" type="video/mp4"></video><h3>Settle</h3><p>빛과 온도가 잠의 결로 가라앉는 시간.<br>조명·온도·사운드를 잠들기 편한 상태로 조절합니다.</p></article><article class="rhythm-card cycle"><video class="rhythm-motion" width="1024" height="683" autoplay muted loop playsinline preload="none" poster="./assets/showing/cycle-loop.jpg" aria-label="Cycle 움직이는 이미지"><source src="./assets/showing/cycle-loop.mp4" type="video/mp4"></video><video class="rhythm-hover-video" muted loop playsinline preload="none" aria-hidden="true"><source src="./assets/showing/cycle-hover.mp4" type="video/mp4"></video><h3>Cycle</h3><p>나만의 수면 리듬이 쌓이는 시간.<br>최근 7일의 수면 흐름과 다음 자동화 일정을 확인합니다.</p></article></section>
+<section class="show-section persona" id="persona">
+  <div class="persona-stage">
+    <div class="persona-media"><img class="persona-photo" width="1672" height="941" src="./assets/showing/persona-lavender.webp" alt="아침 햇살이 드는 침실에서 이불에 기대어 누운 여성" decoding="async"></div>
+    <div class="persona-copy">
+      <span class="persona-eyebrow pr">Persona</span>
+      <h2 class="pr"><span class="pl">“피곤한데도 잠드는</span><br><span class="pl">과정만큼은 계속 미뤄져요.”</span></h2>
+      <p class="pr">퇴근이 늦은 날에는 침대에 누워서도 업무 메시지와 내일의 할 일을 떠올린다. 잠이 오기 전까지 휴대폰을 보며 시간을 보내고, 조명 · 온도 · 사운드는 그때그때 따로 조절한다. ‘잘 자야지’라는 마음은 있지만 매일 같은 방법을 반복하기는 어렵다.</p>
+      <div class="persona-columns">
+        <div><h3>Needs</h3><ul><li>여러 기기를 따로 만지지<br>않고 잠들고 싶어요.</li><li>오늘의 컨디션에 맞는<br>루틴을 바로 알고 싶어요.</li></ul></div>
+        <div><h3>Solution</h3><ul><li>한 번의 시작으로 조명·<br>매트리스·사운드를 연결</li><li>짧은 감정 체크 기반의<br>개인화 루틴 제안</li></ul></div>
+      </div>
+    </div>
+  </div></section>
+<section class="show-section principles dark" id="design-principles">
+  <h2>3가지 핵심 방향성을 바탕으로<br>나만의 수면 리듬을 만들어갑니다.</h2>
+  <div class="principles-flow"><article class="principle"><span class="principle-number">01</span><h3>ADAPTIVE</h3><p class="principle-headline">시간의 흐름에 따라 변화하는 수면 환경</p><p>사용자의 수면·기상 시간에 맞춰 조명,<br>온도, 사운드 환경이 자동으로 변화합니다.</p></article><article class="principle"><span class="principle-number">02</span><h3>PERSONALIZED</h3><p class="principle-headline">나의 수면 습관을 닮은 화면</p><p>개인의 생활 패턴과 수면 습관을 반영하여<br>사용자에게 최적화된 수면 환경을 제공합니다.</p></article><article class="principle"><span class="principle-number">03</span><h3>CONNECTED</h3><p class="principle-headline">하나의 리듬으로 이어지는 경험</p><p>조명, 메트리스, 스피커를 하나의 시스템으로<br>연결해 수면부터 기상까지 통합적으로 제어합니다.</p></article></div></section>
+<section class="show-section moodboard" id="moodboard">
+  <div class="section-intro section-inset"><h2>(Moodboard)</h2><p class="mood-manifesto">A RHYTHM THAT<br>FEELS LIKE A DREAM.</p></div>
+  <div class="mood-pin">
+    <div class="mood-sticky">
+      <div class="mood-track">
+        <figure class="mood-card"><button type="button" class="preview-trigger" data-preview="./assets/showing/mood-light.webp" data-preview-title="Light &amp; response" data-preview-group="mood" aria-label="Light &amp; response 이미지 크게 보기"><span class="mood-media thumb" style="--ar:1024/768"><img class="" width="1024" height="768" src="./assets/showing/mood-light.webp" alt="" decoding="async"></span><span class="mood-label"><span>01 &nbsp; Light &amp; response</span><span class="plus" aria-hidden="true">+</span></span></button></figure>
+        <figure class="mood-card"><button type="button" class="preview-trigger" data-preview="./assets/showing/mood-circle.webp" data-preview-title="Circular control" data-preview-group="mood" aria-label="Circular control 이미지 크게 보기"><span class="mood-media thumb" style="--ar:1080/1440"><img class="" width="1080" height="1440" src="./assets/showing/mood-circle.webp" alt="" decoding="async"></span><span class="mood-label"><span>02 &nbsp; Circular control</span><span class="plus" aria-hidden="true">+</span></span></button></figure>
+        <figure class="mood-card"><button type="button" class="preview-trigger" data-preview="./assets/showing/mood-depth.webp" data-preview-title="Glass &amp; depth" data-preview-group="mood" aria-label="Glass &amp; depth 이미지 크게 보기"><span class="mood-media thumb" style="--ar:1051/1496"><img class="" width="1051" height="1496" src="./assets/showing/mood-depth.webp" alt="" decoding="async"></span><span class="mood-label"><span>03 &nbsp; Glass &amp; depth</span><span class="plus" aria-hidden="true">+</span></span></button></figure>
+        <figure class="mood-card"><button type="button" class="preview-trigger" data-preview="./assets/showing/mood-data.webp" data-preview-title="Quiet data" data-preview-group="mood" aria-label="Quiet data 이미지 크게 보기"><span class="mood-media thumb" style="--ar:736/920"><img class="" width="736" height="920" src="./assets/showing/mood-data.webp" alt="" decoding="async"></span><span class="mood-label"><span>04 &nbsp; Quiet data</span><span class="plus" aria-hidden="true">+</span></span></button></figure>
+      </div>
+      <div class="grid mood-progress" aria-hidden="true">
+        <span class="mood-count"><b>01</b> / 04</span>
+        <span class="mood-bar"><i></i></span>
+        <span class="mood-hint">Scroll →</span>
+      </div>
+    </div>
+  </div></section>
+<section class="show-section typespace dark wide-inset" id="typespace">
+  <div class="section-intro"><h2>(Typespace)</h2>
+    <p>비주얼 및 헤드라인 서체는 Bruno Ace를 사용하여 미래지향적이고 감각적인 RHYTHM의 이미지를 강조했습니다. 독특한 형태와 기하학적인 인상을 통해 스마트 수면 서비스의 기술적인 무드를 표현했으며, 본문 서체는 정보 전달에 용이하고 가독성이 뛰어난 Pretendard를 사용하여 전체적인 균형을 맞췄습니다.</p>
+  </div>
+  <p class="type-quote">RHYTHM adapts your sleep environment to your personal routine. Light, temperature, and sound flow together throughout the night. From falling asleep to waking up,</p>
+  <div class="type-specimens"><figure><span>Aa</span><figcaption>Bruno Ace</figcaption></figure><figure><span>Aa</span><figcaption>Pretendard</figcaption></figure></div></section>
+<section class="show-section color dark" id="color">
+  <div class="section-intro section-inset"><h2>(Color)</h2>
+    <p>나이트 블랙과 문 화이트를 바탕으로 어두운 화면에서도 정보가 또렷하게 읽히도록 했습니다. 라벤더 글로우와 더스크 바이올렛은 버튼과 선택 상태를 강조하고, 미스트 블루는 수면의 흐름을 표현합니다.</p>
+  </div>
+  <figure class="palette"><div class="palette-capsule" aria-hidden="true"></div><ul><li><span>Night Black</span><span>#070708</span></li><li><span>Moon White</span><span>#F4F5EE</span></li><li><span>Lavender Glow</span><span>#DDD8F5</span></li><li><span>Dusk Violet</span><span>#6754A3</span></li><li><span>Mist Blue</span><span>#B7C4EF</span></li></ul></figure></section>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="rhythm-icon-home" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V15H9V21H3Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-devices" viewBox="0 0 24 24"><path d="M6 6Q6 4 8 4H17Q19 4 19 6V18Q19 20 17 20H8Q6 20 6 18ZM2.5 9V15M22 9V15M10 9H15M10 14H15" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-moon" viewBox="0 0 24 24"><path d="M16.5 3C10.3 1 4 5.5 4 12C4 18 8.4 22 14 22C17.6 22 20.6 20 22 17C14.4 18 10.5 10.3 16.5 3Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-settings" viewBox="0 0 24 24"><path d="M3 6H7M11 6H21M7 6A2 2 0 1 0 11 6A2 2 0 1 0 7 6M3 12H13M17 12H21M13 12A2 2 0 1 0 17 12A2 2 0 1 0 13 12M3 18H7M11 18H21M7 18A2 2 0 1 0 11 18A2 2 0 1 0 7 18" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-sun" viewBox="0 0 24 24"><path d="M12 7C14.8 7 17 9.2 17 12C17 14.8 14.8 17 12 17C9.2 17 7 14.8 7 12C7 9.2 9.2 7 12 7ZM12 2V4M12 20V22M2 12H4M20 12H22M4.9 4.9L6.3 6.3M17.7 17.7L19.1 19.1M4.9 19.1L6.3 17.7M17.7 6.3L19.1 4.9" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-temp" viewBox="0 0 24 24"><path d="M9 14.4V5.5A3 3 0 0 1 15 5.5V14.4A4.5 4.5 0 1 1 9 14.4ZM12 8V16M12 16A1.5 1.5 0 1 0 12 19A1.5 1.5 0 1 0 12 16Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-sound" viewBox="0 0 24 24"><path d="M2 13H5L8 8L11 18L14 5L17 15L19 11H22" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-calendar" viewBox="0 0 24 24"><path d="M5 5H19Q21 5 21 7V19Q21 21 19 21H5Q3 21 3 19V7Q3 5 5 5ZM3 11H21M8 3V8M16 3V8M7 16H10M14 16H17" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-graph" viewBox="0 0 24 24"><path d="M3 5V21H21M6 16L11 10L15 13L21 5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-bell" viewBox="0 0 24 24"><path d="M4 17H20C18.5 15.5 18 14 18 11V9C18 5.7 15.3 3 12 3S6 5.7 6 9V11C6 14 5.5 15.5 4 17ZM9 20H15" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-play" viewBox="0 0 24 24"><path d="M7 5L20 12L7 19Z" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-back" viewBox="0 0 24 24"><path d="M15.5 5L8.5 12L15.5 19" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-next" viewBox="0 0 24 24"><path d="M8.5 5L15.5 12L8.5 19" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-arrow" viewBox="0 0 24 24"><path d="M3 12H21M15 6L21 12L15 18" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-plus" viewBox="0 0 24 24"><path d="M12 3V21M3 12H21" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-minus" viewBox="0 0 24 24"><path d="M5 12H19" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-close" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-clock" viewBox="0 0 24 24"><path d="M12 2A10 10 0 1 0 12 22A10 10 0 1 0 12 2ZM12 5.5V12H17" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-bed" viewBox="0 0 24 24"><path d="M3 5V20M21 20V14H3M5 14V9H9Q11 9 11 11V14M11 10H18Q21 10 21 13V14" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+  <symbol id="rhythm-icon-volume" viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3ZM16 9Q19 12 16 15M18.5 6.5Q23.5 12 18.5 17.5" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round"/></symbol>
+</svg>
+
+<section class="show-section icon-system" id="icon-system" aria-labelledby="icon-system-title">
+  <div class="section-intro section-inset"><h2 id="icon-system-title">(Icon System)</h2><p>24px 그리드에 얇고 균일한 선으로 아이콘을 정리했습니다.<br>빛·온도·소리 제어부터 수면 기록까지 같은 형태를 사용합니다.</p></div>
+  <div class="icon-study">
+    <div class="icon-stage">
+      <div class="icon-stage-figure">
+        <svg class="icon-guides" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <path d="M0 0L120 120M120 0L0 120M60 0V120M0 60H120"/>
+          <circle cx="60" cy="60" r="49"/><circle cx="60" cy="60" r="27"/>
+          <rect x="11" y="11" width="98" height="98"/>
+        </svg>
+        <svg class="icon-spotlight" viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-home"></use></svg>
+      </div>
+      <p class="icon-stage-label">홈</p>
+    </div>
+    <ul class="icon-grid" aria-label="아이콘 선택">
+      <li><button class="icon-select" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-home"></use></svg><span>홈</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-devices"></use></svg><span>기기</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-moon"></use></svg><span>수면</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-settings"></use></svg><span>설정</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-sun"></use></svg><span>빛 밝기</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-temp"></use></svg><span>매트리스 온도</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-sound"></use></svg><span>수면 사운드</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-calendar"></use></svg><span>자동화 일정</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-graph"></use></svg><span>수면 기록</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-bell"></use></svg><span>알림</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-play"></use></svg><span>재생</span></button></li>
+      <li><button class="icon-select" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#rhythm-icon-pause"></use></svg><span>일시정지</span></button></li>
+    </ul>
+  </div>
+</section>
+<section class="show-section app-controls" id="app-controls" aria-labelledby="ac-title">
+  <div class="ac-head"><h2 id="ac-title">UI Components</h2><p>RHYTHM 앱 화면에 실제로 쓰인 버튼, 칩, 탭, 토글, 슬라이더를 모았습니다. 직접 눌러보세요.</p></div>
+  <div class="ac-panel">
+    <div class="ac-row"><span class="ac-label">CONDITION</span><div class="ac-body"><p class="ac-q">지금 어떤가요?</p><div class="ac-chips"><button type="button" class="ac-chip" aria-pressed="false">평온해요</button><button type="button" class="ac-chip is-on" aria-pressed="true">피곤해요</button><button type="button" class="ac-chip" aria-pressed="false">긴장돼요</button></div></div></div>
+    <div class="ac-row"><span class="ac-label">SOUND TAB</span><div class="ac-body"><div class="ac-tabs" role="tablist"><button type="button" role="tab" class="ac-tab" aria-selected="false">전체</button><button type="button" role="tab" class="ac-tab" aria-selected="false">노이즈</button><button type="button" role="tab" class="ac-tab is-on" aria-selected="true">자연</button><button type="button" role="tab" class="ac-tab" aria-selected="false">속삭임</button><i class="ac-tab-bar"></i></div><div class="ac-player"><span class="ac-thumb"></span><span class="ac-track-name"><b>창가의 빗소리</b><small>창문 너머로 잔잔하게 내리는 비</small></span><em class="ac-playing">재생 중</em><button type="button" class="ac-play is-playing" aria-label="재생/일시정지"><i></i></button></div></div></div>
+    <div class="ac-row"><span class="ac-label">REPEAT DAYS</span><div class="ac-body"><div class="ac-days"><button type="button" class="ac-day" aria-pressed="false">월</button><button type="button" class="ac-day is-on" aria-pressed="true">화</button><button type="button" class="ac-day" aria-pressed="false">수</button><button type="button" class="ac-day is-on" aria-pressed="true">목</button><button type="button" class="ac-day" aria-pressed="false">금</button><button type="button" class="ac-day is-on" aria-pressed="true">토</button><button type="button" class="ac-day" aria-pressed="false">일</button></div></div></div>
+    <div class="ac-row"><span class="ac-label">TOGGLE</span><div class="ac-body"><div class="ac-toggles"><div class="ac-toggle-row"><span><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>자동화</span><button type="button" class="ac-toggle" role="switch" aria-checked="true" aria-label="자동화"><i></i></button></div><div class="ac-toggle-row"><span><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20h4"/></svg>취침 루틴 알림</span><button type="button" class="ac-toggle" role="switch" aria-checked="true" aria-label="취침 루틴 알림"><i></i></button></div><div class="ac-toggle-row"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>기상 알림</span><button type="button" class="ac-toggle" role="switch" aria-checked="false" aria-label="기상 알림"><i></i></button></div></div></div></div>
+    <div class="ac-row"><span class="ac-label">LIGHT</span><div class="ac-body"><div class="ac-light"><span class="ac-light-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><b class="ac-light-val">20%</b><div class="ac-slider" role="slider" tabindex="0" aria-label="밝기" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><span class="ac-slider-fill"></span><span class="ac-slider-knob"></span><span class="ac-slider-dots"></span></div><span class="ac-light-cap">0%</span><span class="ac-light-cap">100%</span></div></div></div>
+    <div class="ac-row"><span class="ac-label">MATTRESS</span><div class="ac-body"><div class="ac-temp"><div class="ac-zones"><button type="button" class="ac-zone" data-v="24"><span>머리</span><b>24°</b></button><button type="button" class="ac-zone" data-v="27"><span>등</span><b>27°</b></button><button type="button" class="ac-zone is-on" data-v="29"><span>허리</span><b>29°</b></button><button type="button" class="ac-zone" data-v="28"><span>다리</span><b>28°</b></button></div><div class="ac-stepper"><button type="button" class="ac-step" data-d="-1" aria-label="1도 낮추기">−</button><b class="ac-temp-val">29°</b><button type="button" class="ac-step" data-d="1" aria-label="1도 높이기">+</button></div><small class="ac-temp-cap">허리 온도 · 1°C씩 조절</small></div></div></div>
+    <div class="ac-row"><span class="ac-label">BUTTON</span><div class="ac-body"><div class="ac-buttons"><button type="button" class="ac-btn ac-primary">루틴 시작하기 <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button type="button" class="ac-btn ac-secondary">루틴 종료</button><button type="button" class="ac-btn ac-close" aria-label="닫기">×</button><button type="button" class="ac-btn ac-primary ac-plus">기기 추가하기 <span>+</span></button></div></div></div>
+    <div class="ac-row"><span class="ac-label">TAB BAR</span><div class="ac-body"><nav class="ac-nav" aria-label="하단 탭 예시"><button type="button" class="ac-nav-btn is-on"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>홈</span></button><button type="button" class="ac-nav-btn"><svg viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="12" rx="4"/><path d="M9 12h6"/></svg><span>기기</span></button><button type="button" class="ac-nav-btn"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span>수면</span></button><button type="button" class="ac-nav-btn"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="8" cy="17" r="1.6"/></svg><span>설정</span></button></nav></div></div>
+  </div>
+</section>
+<section class="show-section wireframe" id="wireframe" aria-labelledby="wire-title">
+  <div class="wire-heading">
+    <h2 id="wire-title">Wireframe</h2>
+  </div>
+  <div class="wire-scroll" id="wire-scroll" role="region" aria-labelledby="wire-title" tabindex="0">
+    <div class="wire-row">
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-splash.svg" data-preview-title="시작 와이어프레임" data-preview-group="wire" aria-label="시작 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-splash.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">시작</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-home.svg" data-preview-title="홈 와이어프레임" data-preview-group="wire" aria-label="홈 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-home.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">홈</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-bedtime.svg" data-preview-title="취침 준비 와이어프레임" data-preview-group="wire" aria-label="취침 준비 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-bedtime.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">취침 준비</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-control.svg" data-preview-title="기기별 제어 와이어프레임" data-preview-group="wire" aria-label="기기별 제어 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-control.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">기기별 제어</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-light.svg" data-preview-title="빛 환경 와이어프레임" data-preview-group="wire" aria-label="빛 환경 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-light.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">빛 환경</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-sound.svg" data-preview-title="수면 사운드 와이어프레임" data-preview-group="wire" aria-label="수면 사운드 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-sound.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">수면 사운드</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-temperature.svg" data-preview-title="매트리스 온도 와이어프레임" data-preview-group="wire" aria-label="매트리스 온도 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-temperature.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">매트리스 온도</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-sound-all.svg" data-preview-title="소리 선택 · 전체 와이어프레임" data-preview-group="wire" aria-label="소리 선택 · 전체 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-sound-all.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">소리 선택 · 전체</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-sound-nature.svg" data-preview-title="소리 선택 · 자연 와이어프레임" data-preview-group="wire" aria-label="소리 선택 · 자연 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-sound-nature.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">소리 선택 · 자연</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-schedule.svg" data-preview-title="자동화 일정 와이어프레임" data-preview-group="wire" aria-label="자동화 일정 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-schedule.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">자동화 일정</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-habits.svg" data-preview-title="수면 습관 와이어프레임" data-preview-group="wire" aria-label="수면 습관 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-habits.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">수면 습관</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-record.svg" data-preview-title="수면 기록 상세 와이어프레임" data-preview-group="wire" aria-label="수면 기록 상세 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-record.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">수면 기록 상세</figcaption></figure>
+        <figure><button type="button" class="preview-trigger" data-preview="./assets/showing/wire-settings.svg" data-preview-title="설정 와이어프레임" data-preview-group="wire" aria-label="설정 와이어프레임 크게 보기"><img class="" width="205" height="479" src="./assets/showing/wire-settings.svg" alt="" decoding="async"></button><figcaption class="visually-hidden">설정</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="show-section app-screens" id="app-screens">
+  <h2 class="visually-hidden">App screens</h2>
+  <figure class="home-mockup"><img src="./assets/showing/home-mockup.webp?v=1" width="1672" height="941" alt="흰 침구 위에 놓인 RHYTHM 홈 화면" decoding="async"></figure>
+  <figure class="home-mockup bed-mockup"><img src="./assets/showing/bed-phone-mockup.webp?v=1" width="2400" height="1351" alt="침대에서 RHYTHM 앱을 보는 모습과 조명·온도·사운드·수면 기록 기능 카드" decoding="async"></figure>
+  <div class="app-row app-home"><div class="app-text"><h3 class="app-heading"><button class="app-link" type="button" data-open="home">(HOME) <span aria-hidden="true">↗</span></button></h3><p>로고와 빛의 흐름으로 시작되는 스플래시에서 홈 화면으로 이어집니다. 홈에서는 현재 수면 환경과 기상 예정 시간을 한눈에 확인하고, 실행 중인 회복 루틴을 관리할 수 있습니다.</p></div><div class="phone-grid" style="--count:3"><figure class="phone  splash"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/splash.webp?v=icons" data-preview-title="시작" data-preview-group="app" aria-label="시작 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/splash.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">시작<span class="plus" aria-hidden="true">+</span></span></button></figure><figure class="phone  home"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/home.webp?v=icons" data-preview-title="홈" data-preview-group="app" aria-label="홈 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/home.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">홈<span class="plus" aria-hidden="true">+</span></span></button></figure><figure class="phone  bedtime"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/bedtime.webp?v=icons2" data-preview-title="취침 준비" data-preview-group="app" aria-label="취침 준비 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/bedtime.webp?v=icons2" alt="" decoding="async"></span></span><span class="phone-label">취침 준비<span class="plus" aria-hidden="true">+</span></span></button></figure></div></div>
+  <div class="app-row app-control"><div class="app-text"><h3 class="app-heading"><button class="app-link" type="button" data-open="control">(CONTROL) <span aria-hidden="true">↗</span></button></h3><p>기기별 제어 화면에서는 조명 밝기, 실내 온도, 수면 사운드의 상태를 카드 형태로 한눈에 확인할 수 있습니다. 각 카드를 누르면 상세 화면으로 이동해 원하는 수면 환경으로 조절할 수 있습니다.</p></div><div class="phone-grid" style="--count:4"><figure class="phone  control"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/control.webp?v=icons" data-preview-title="기기별 제어" data-preview-group="app" aria-label="기기별 제어 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/control.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">기기별 제어<span class="plus" aria-hidden="true">+</span></span></button></figure><figure class="phone  light"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/light.webp?v=icons" data-preview-title="빛 환경" data-preview-group="app" aria-label="빛 환경 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/light.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">빛 환경<span class="plus" aria-hidden="true">+</span></span></button><p class="phone-caption">슬라이더로 조명 밝기를 조절하고, 적용하기로 수면 환경에 반영합니다.</p></figure><figure class="phone  sound"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/sound.webp?v=icons" data-preview-title="수면 사운드" data-preview-group="app" aria-label="수면 사운드 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="504" height="1142" src="./assets/showing/sound.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">수면 사운드<span class="plus" aria-hidden="true">+</span></span></button><p class="phone-caption">원하는 사운드를 고르고, 슬라이더로 볼륨을 조절합니다.</p></figure><figure class="phone  temperature"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/temperature.webp?v=icons" data-preview-title="매트리스 온도" data-preview-group="app" aria-label="매트리스 온도 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/temperature.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">매트리스 온도<span class="plus" aria-hidden="true">+</span></span></button><p class="phone-caption">머리·등·허리·다리의 온도를 확인하고, 부위별로 1°C씩 조절합니다.</p></figure></div></div>
+  <section class="sound-scenes" aria-label="Sound scenes"><div class="ss-sticky">
+  <div class="ss-left"><span class="phone-body ss-phone"><span class="phone-display"><canvas class="ss-screen" width="860" height="1864"></canvas></span></span>
+    <ol class="ss-list"></ol><p class="ss-eyebrow">(SOUND SCENES)</p></div>
+  <div class="ss-right"><canvas class="ss-video"></canvas><button type="button" class="ss-sound" aria-pressed="false" aria-label="소리 켜기"><span class="ss-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><em>SOUND OFF</em></button><div class="ss-cap"><b></b><p></p></div></div>
+</div></section>
+  <div class="app-row app-sound"><div class="app-text" aria-hidden="true"></div><div class="phone-grid" style="--count:2"><figure class="phone  sound-all"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/sound-all.webp?v=icons" data-preview-title="소리 선택 · 전체" data-preview-group="app" aria-label="소리 선택 · 전체 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/sound-all.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">소리 선택 · 전체<span class="plus" aria-hidden="true">+</span></span></button></figure><figure class="phone  sound-nature"><button class="preview-trigger phone-trigger" type="button" data-preview="./assets/showing/sound-nature.webp?v=icons" data-preview-title="소리 선택 · 자연" data-preview-group="app" aria-label="소리 선택 · 자연 화면 크게 보기"><span class="phone-body"><span class="phone-display"><img class="" width="860" height="1864" src="./assets/showing/sound-nature.webp?v=icons" alt="" decoding="async"></span></span><span class="phone-label">소리 선택 · 자연<span class="plus" aria-hidden="true">+</span></span></button></figure></div></div>
+  <div class="app-row app-rhythm rh-steps" style="--steps:4"><div class="rh-sticky">
+    <div class="rh-left"><div class="rh-head"><h3 class="app-heading"><button class="app-link" type="button" data-open="habits">(RHYTHM) <span aria-hidden="true">↗</span></button></h3><p class="rh-sub">일정 · 습관 · 기록 · 설정</p><div class="rh-dashes"><button type="button" class="rh-dash is-active" data-i="0" aria-label="자동화 일정"></button><button type="button" class="rh-dash" data-i="1" aria-label="수면 습관"></button><button type="button" class="rh-dash" data-i="2" aria-label="수면 기록 상세"></button><button type="button" class="rh-dash" data-i="3" aria-label="설정"></button></div></div><div class="rh-titles"><p class="rh-title is-active" data-i="0"><b>자동화 일정</b><span>Automation Schedule</span></p><p class="rh-title" data-i="1"><b>수면 습관</b><span>Sleep Habits</span></p><p class="rh-title" data-i="2"><b>수면 기록 상세</b><span>Sleep Record</span></p><p class="rh-title" data-i="3"><b>설정</b><span>Settings</span></p></div></div>
+    <div class="rh-phone"><span class="phone-body"><span class="phone-display"><figure class="phone schedule rh-screen is-active" data-i="0"><button class="preview-trigger" type="button" data-preview="./assets/showing/schedule.webp?v=icons" data-preview-title="자동화 일정" data-preview-group="app" aria-label="자동화 일정 화면 크게 보기"><img width="860" height="1864" src="./assets/showing/schedule.webp?v=icons" alt="자동화 일정 화면" decoding="async"></button></figure><figure class="phone habits rh-screen" data-i="1"><button class="preview-trigger" type="button" data-preview="./assets/showing/habits.webp?v=icons" data-preview-title="수면 습관" data-preview-group="app" aria-label="수면 습관 화면 크게 보기"><img width="860" height="1864" src="./assets/showing/habits.webp?v=icons" alt="수면 습관 화면" decoding="async"></button></figure><figure class="phone record rh-screen" data-i="2"><button class="preview-trigger" type="button" data-preview="./assets/showing/record.webp?v=icons" data-preview-title="수면 기록 상세" data-preview-group="app" aria-label="수면 기록 상세 화면 크게 보기"><img width="860" height="1864" src="./assets/showing/record.webp?v=icons" alt="수면 기록 상세 화면" decoding="async"></button></figure><figure class="phone settings rh-screen" data-i="3"><button class="preview-trigger" type="button" data-preview="./assets/showing/settings.webp?v=icons" data-preview-title="설정" data-preview-group="app" aria-label="설정 화면 크게 보기"><img width="860" height="1864" src="./assets/showing/settings.webp?v=icons" alt="설정 화면" decoding="async"></button></figure></span></span></div>
+    <div class="rh-right"><div class="rh-info is-active" data-i="0"><p class="rh-name"><b>자동화 일정</b><span>{01}</span></p><p class="rh-meta"><b>RHYTHM 탭</b><span>Automation Schedule</span></p><dl><dt>DESCRIPTION</dt><dd><p>근무 일정에 맞춰 수면 환경이 자동으로 실행될 시간과 요일을 정합니다.</p></dd></dl></div><div class="rh-info" data-i="1"><p class="rh-name"><b>수면 습관</b><span>{02}</span></p><p class="rh-meta"><b>RHYTHM 탭</b><span>Sleep Habits</span></p><dl><dt>DESCRIPTION</dt><dd><p>다음 자동화 일정과 최근 7일간의 수면 흐름을 한 화면에서 확인합니다.</p></dd></dl></div><div class="rh-info" data-i="2"><p class="rh-name"><b>수면 기록 상세</b><span>{03}</span></p><p class="rh-meta"><b>RHYTHM 탭</b><span>Sleep Record</span></p><dl><dt>DESCRIPTION</dt><dd><p>하루의 총 수면 시간과 잠든 · 기상 시각, 밤사이 수면 흐름을 자세히 보여줍니다.</p></dd></dl></div><div class="rh-info" data-i="3"><p class="rh-name"><b>설정</b><span>{04}</span></p><p class="rh-meta"><b>RHYTHM 탭</b><span>Settings</span></p><dl><dt>DESCRIPTION</dt><dd><p>연결된 기기 상태와 취침 · 기상 알림을 한곳에서 관리합니다.</p></dd></dl></div></div>
+  </div></div>
+</section>
+<section class="show-section app-gallery" id="app-gallery">
+  <h2 class="visually-hidden">RHYTHM App Gallery</h2>
+  <button type="button" class="preview-trigger gallery-trigger" data-preview="./assets/showing/gallery.webp?v=icons" data-preview-title="RHYTHM App Gallery" data-preview-group="gallery" aria-label="RHYTHM 앱 목업 크게 보기"><img class="gallery-tone" width="2048" height="1280" src="./assets/showing/gallery.webp?v=icons" alt="여러 RHYTHM 앱 화면을 표시하는 아이폰 목업" decoding="async"><span class="plus" aria-hidden="true">+</span></button></section>
+
+<footer class="closing show-section">
+  <h2>FIND YOUR OWN RHYTHM.</h2>
+  <div class="closing-body">
+    <p>당신의 하루에 맞춰 변화하는 수면 환경.<br>잠드는 시간부터 깨어나는 순간까지,<br>RHYTHM이 나만의 수면 리듬을 이어갑니다.</p>
+    <div><p>LIGHT · TEMPERATURE · SOUND<br>DESIGNED AROUND YOUR RHYTHM.</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </div>
+</footer>
+  </main>
+  <dialog class="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-shell">
+      <header class="preview-header">
+        <h2 id="preview-title"></h2>
+        <form method="dialog"><button type="submit" class="preview-action dialog-close" aria-label="닫기" autofocus>×</button></form>
+      </header>
+      <div class="preview-stage">
+        <button type="button" class="preview-action preview-prev" aria-label="이전 이미지">←</button>
+        <img alt="">
+        <button type="button" class="preview-action preview-next" aria-label="다음 이미지">→</button>
+      </div>
+      <p class="preview-counter" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>
