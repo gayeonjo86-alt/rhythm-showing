@@ -1338,3 +1338,8 @@ body:has(.preview-dialog[open]) { overflow: hidden; }
 .home-mockup img{transform:translateY(60px) scale(1.18);filter:brightness(.55);transition:transform 1.6s cubic-bezier(.2,.7,.2,1),filter 1.2s ease-out;}
 .home-mockup.is-in img{transform:none;filter:none;}
 @media (prefers-reduced-motion: reduce){.home-mockup img{filter:none;transform:none;transition:none;}}
+
+/* hover hint above the first service; out of the flow so the three cards stay aligned */
+.service-card { position: relative; }
+.svc-hint { position: absolute; left: 0; bottom: 100%; padding-bottom: .9em; font-size: clamp(.75rem, .9vw, 1.0625rem); line-height: 1.4; white-space: nowrap; color: color-mix(in srgb, currentColor 58%, transparent); }
+@media (hover: none) { .svc-hint { display: none; } }
